@@ -1,0 +1,9 @@
+n_train: 160
+n_val: 40
+n_test: 40
+image_size: 96
+batch_size: 16
+epochs: 5
+backbone: MobileNetV2      # swap for InceptionResNetV2 / GoogLeNet-InceptionV3 to mirror the original 2020 project
+pretrained_weights: none   # set to "imagenet" when running outside a network-restricted sandbox
+seed: 42
